@@ -1,0 +1,132 @@
+[
+    {
+        "model": "api.pokemon",
+        "pk": 1,
+        "fields": {
+            "name": "Bulbasaur",
+            "pokedex_id": 1,
+            "type_primary": "Grass",
+            "type_secondary": "Poison",
+            "hp": 45,
+            "attack": 49,
+            "defense": 49
+        }
+    },
+    {
+        "model": "api.pokemon",
+        "pk": 2,
+        "fields": {
+            "name": "Ivysaur",
+            "pokedex_id": 2,
+            "type_primary": "Grass",
+            "type_secondary": "Poison",
+            "hp": 60,
+            "attack": 62,
+            "defense": 63
+        }
+    },
+    {
+        "model": "api.pokemon",
+        "pk": 3,
+        "fields": {
+            "name": "Venusaur",
+            "pokedex_id": 3,
+            "type_primary": "Grass",
+            "type_secondary": "Poison",
+            "hp": 80,
+            "attack": 82,
+            "defense": 83
+        }
+    },
+    {
+        "model": "api.pokemon",
+        "pk": 4,
+        "fields": {
+            "name": "Charmander",
+            "pokedex_id": 4,
+            "type_primary": "Fire",
+            "type_secondary": "",
+            "hp": 39,
+            "attack": 52,
+            "defense": 43
+        }
+    },
+    {
+        "model": "api.pokemon",
+        "pk": 5,
+        "fields": {
+            "name": "Charmeleon",
+            "pokedex_id": 5,
+            "type_primary": "Fire",
+            "type_secondary": "",
+            "hp": 58,
+            "attack": 64,
+            "defense": 58
+        }
+    },
+    {
+        "model": "api.pokemon",
+        "pk": 6,
+        "fields": {
+            "name": "Charizard",
+            "pokedex_id": 6,
+            "type_primary": "Fire",
+            "type_secondary": "Flying",
+            "hp": 78,
+            "attack": 84,
+            "defense": 78
+        }
+    },
+    {
+        "model": "api.pokemon",
+        "pk": 7,
+        "fields": {
+            "name": "Squirtle",
+            "pokedex_id": 7,
+            "type_primary": "Water",
+            "type_secondary": "",
+            "hp": 44,
+            "attack": 48,
+            "defense": 65
+        }
+    },
+    {
+        "model": "api.pokemon",
+        "pk": 8,
+        "fields": {
+            "name": "Wartortle",
+            "pokedex_id": 8,
+            "type_primary": "Water",
+            "type_secondary": "",
+            "hp": 59,
+            "attack": 63,
+            "defense": 80
+        }
+    },
+    {
+        "model": "api.pokemon",
+        "pk": 9,
+        "fields": {
+            "name": "Blastoise",
+            "pokedex_id": 9,
+            "type_primary": "Water",
+            "type_secondary": "",
+            "hp": 79,
+            "attack": 83,
+            "defense": 100
+        }
+    },
+    {
+        "model": "api.pokemon",
+        "pk": 10,
+        "fields": {
+            "name": "Pikachu",
+            "pokedex_id": 25,
+            "type_primary": "Electric",
+            "type_secondary": "",
+            "hp": 35,
+            "attack": 55,
+            "defense": 40
+        }
+    }
+]
